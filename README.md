@@ -1,110 +1,106 @@
 
-<div align="center">
+
+\<div align="center">
 
 # ¡Hola! Soy Hector Esneyder Moreno 👋
 
-### Software Developer | ADSO Student at SENA 🇨🇴
+### Desarrollador de Software en formación | ADSO - SENA 🇨🇴
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Developer+in+Progress;Java+%7C+JavaScript+%7C+React;Learning+Backend+Development;Building+Projects+and+New+Ideas" />
+**Construyendo soluciones, aprendiendo tecnología y convirtiendo ideas en código.**
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Estudiante+ADSO+-+SENA;Backend+Developer+en+formaci%C3%B3n;Java+%7C+Spring+Boot+%7C+JHipster;Frontend+con+React%2C+HTML+y+CSS](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Estudiante+ADSO+-+SENA;Backend+Developer+en+formaci%C3%B3n;Java+%7C+Spring+Boot+%7C+JHipster;Frontend+con+React%2C+HTML+y+CSS)" />
 
----
-
-## 👨‍💻 My personal profile
-
-<table>
-<tr>
-<td width="35%" align="center">
-
-<img src="https://octodex.github.com/images/Robotocat.png" width="220" alt="Robotocat" />
-
-</td>
-<td width="65%">
-
-### My name is Hector Esneyder Moreno Rincón.
-
-I'm a software development student at **SENA (ADSO)** from Colombia.
-
-I'm passionate about technology, programming and building solutions through software development.
-
-- 🎓 Software Analysis and Development student.
-- 💻 Focused on Backend and Web Development.
-- ☕ Learning Java and Object-Oriented Programming.
-- 🌐 Practicing HTML, CSS and JavaScript.
-- 🗄️ Working with PostgreSQL databases.
-- 🚀 Always learning and improving my skills.
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-## 🧠 My knowledge
+## 👨‍💻 Sobre mí
 
-### 💻 Programming languages & Web Development
+Soy estudiante de **Tecnología en Análisis y Desarrollo de Software (ADSO) del SENA**, actualmente en transición al **sexto trimestre** de formación.
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css,react,bootstrap" />
-</p>
+Durante mi proceso académico he trabajado en el análisis, diseño y desarrollo de soluciones de software, fortaleciendo mis conocimientos tanto en Backend como en Frontend.
 
-### 🗄️ Database technologies
+Me interesa especialmente el desarrollo Backend con Java y la construcción de aplicaciones que integren bases de datos, servicios y APIs REST.
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
-
-### 🛠️ Tools & Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,dbeaver" />
-</p>
+- 🎓 Formación: Tecnología en Análisis y Desarrollo de Software - SENA.
+- 📍 Colombia.
+- ☕ Enfoque Backend: Java, Spring Boot y JHipster.
+- 🌐 Desarrollo Frontend: HTML, CSS y React.
+- 🗄️ Bases de datos: PostgreSQL y SQL.
+- 🔗 Integración de aplicaciones mediante APIs REST.
+- 🚀 En constante aprendizaje y crecimiento profesional.
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 Tecnologías y herramientas
 
-### 🏍️ Águilas de Asfalto
+### ⚙️ Backend
 
-A software development project focused on managing motorcycle workshop operations.
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,spring](https://skillicons.dev/icons?i=java,spring)" />
+\<img src="[https://img.shields.io/badge/JHipster-3E8ACC?style=for-the-badge&logo=jhipster&logoColor=white](https://img.shields.io/badge/JHipster-3E8ACC?style=for-the-badge\&logo=jhipster\&logoColor=white)" />
+\</p>
 
-**Main modules:**
-- Customer management.
-- Mechanics management.
-- Services management.
-- Spare parts management.
+### 🎨 Frontend
 
-### 💻 Academic Projects
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,bootstrap)" /> \</p>
 
-A collection of projects and exercises developed during my ADSO training at SENA.
+### 🗄️ Bases de datos
 
----
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
+\</p>
 
-## 📊 GitHub Statistics
+### 🔧 Herramientas de desarrollo
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DevEscaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevEscaa&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=DevEscaa&theme=tokyonight&hide_border=true" />
-
-</div>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,idea,linux](https://skillicons.dev/icons?i=git,github,postman,vscode,idea,linux)" />
+\</p>
 
 ---
 
-## 🌎 Profile views
+## 📂 Proyectos destacados
 
-<div align="center">
+### 🏍️ GEAR EAGLE
 
-<img src="https://komarev.com/ghpvc/?username=DevEscaa&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
+Proyecto académico de desarrollo de software orientado a la gestión de un taller de motocicletas.
 
-### 💡 "Every line of code is another step forward."
+El sistema busca facilitar la administración de los procesos del negocio mediante módulos para:
 
-**Thanks for visiting my profile!** 🤝
+- Gestión de clientes.
+- Gestión de mecánicos y personal operativo.
+- Administración de servicios.
+- Control de repuestos.
+- Gestión de usuarios y roles.
 
-</div>
+**Enfoque tecnológico:** Java, Spring Boot, React, PostgreSQL y APIs REST.
+
+### 💻 Proyectos académicos ADSO
+
+Desarrollo de ejercicios y aplicaciones durante mi formación en el SENA, aplicando programación orientada a objetos, bases de datos, modelado UML, desarrollo web y control de versiones.
+
+---
+
+## 📊 Mi actividad en GitHub
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DevEscaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=DevEscaa\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DevEscaa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DevEscaa\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=DevEscaa&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DevEscaa\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 🚀 Aprendiendo hoy, construyendo el desarrollador de mañana.
+
+**Gracias por visitar mi perfil.**
+
+\</div>
